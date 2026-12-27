@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/straw-hat.jpg" alt="Straw Hat" width="220" />
+  <img src="./sombrero%20de%20paja%20luffy.png" alt="Straw Hat" width="220" />
 </p>
 
 <h1 align="center">Hi, I'm Maximo Toledo</h1>
@@ -33,22 +33,22 @@
 
 ---
 
-## Tech Stack
+<h2 align="center">Tech Stack</h2>
 
-### Learned
-<p>
+<h3 align="center">Learned</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=c,java,python,mysql,git,github" alt="Learned stack" />
   &nbsp;
   <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" height="48" />
 </p>
 
-### Most used
-<p>
+<h3 align="center">Most used</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,supabase" alt="Most used stack" />
 </p>
 
-### AI tools I work with confidently
-<p>
+<h3 align="center">AI tools I work with confidently</h3>
+<p align="center">
   <a href="https://grok.com"><img src="https://img.shields.io/badge/Grok-111111?style=for-the-badge&logo=x&logoColor=white" alt="Grok" /></a>
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
@@ -58,7 +58,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/nakama.png" alt="Straw Hat crew — mark of friendship" width="900" />
+  <img src="./image.png" alt="Straw Hat crew — mark of friendship" width="900" />
 </p>
 
 <p align="center">
