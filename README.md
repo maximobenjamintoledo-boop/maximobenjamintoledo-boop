@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.jpg" alt="Maximo Toledo wearing a straw hat" width="520" />
+  <img src="./sombrero%20de%20paja.jpg" alt="Maximo Toledo wearing a straw hat" width="520" />
 </p>
 
 <p align="center">
