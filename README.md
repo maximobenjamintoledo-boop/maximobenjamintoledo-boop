@@ -1,9 +1,6 @@
 <p align="center">
-  <img src="./sombrero%20de%20paja%20luffy.png" alt="Straw Hat" width="220" />
+  <img src="./header.png" alt="Maximo Toledo wearing a straw hat" width="520" />
 </p>
-
-<h1 align="center">Hi, I'm Maximo Toledo</h1>
-<p align="center"><em>Also known as Masi</em></p>
 
 <p align="center">
   Information Systems Engineering Student (UTN-FRT) · Software Development, Applied AI & Automation
@@ -58,7 +55,7 @@
 ---
 
 <p align="center">
-  <img src="./image.png" alt="Straw Hat crew — mark of friendship" width="900" />
+  <img src="./image.png" alt="Straw Hat crew — mark of friendship" width="420" />
 </p>
 
 <p align="center">
