@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.png" alt="Maximo Toledo — Also known as Masi" width="520" />
+  <img src="./sombrero%20de%20paja%20luffy.png" alt="Maximo Toledo — Also known as Masi" width="520" />
 </p>
 
 <p align="center">
