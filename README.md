@@ -55,7 +55,7 @@
 ---
 
 <p align="center">
-  <img src="./image.png" alt="Straw Hat crew — mark of friendship" width="420" />
+  <img src="./sombreros%20de%20paja%20team.png" alt="Straw Hat crew — mark of friendship" width="420" />
 </p>
 
 <p align="center">
