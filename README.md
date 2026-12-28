@@ -36,7 +36,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,java,python,mysql,git,github" alt="Learned stack" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" height="48" />
+  <img src="./antigravity.png" alt="Antigravity" height="48" />
 </p>
 
 <h3 align="center">Most used</h3>
@@ -46,12 +46,16 @@
 
 <h3 align="center">AI tools I work with confidently</h3>
 <p align="center">
-  <a href="https://grok.com"><img src="https://img.shields.io/badge/Grok-111111?style=for-the-badge&logo=x&logoColor=white" alt="Grok" /></a>
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <a href="https://grok.com">
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" alt="Grok" height="40" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Claude Code" height="40" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="ChatGPT" height="40" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" height="40" />
 </p>
-
 ---
 
 <p align="center">
