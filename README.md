@@ -29,14 +29,13 @@
 - **Languages:** Spanish (Native) · English (A2, Intermediate) · German (A2, Intermediate)
 
 ---
-
 <h2 align="center">Tech Stack</h2>
 
 <h3 align="center">Learned</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,java,python,mysql,git,github" alt="Learned stack" />
   &nbsp;
-  <img src="./antigravity.png" alt="Antigravity" height="48" />
+  <img src="./antigravity%20logo.png" alt="Antigravity" height="48" />
 </p>
 
 <h3 align="center">Most used</h3>
@@ -47,14 +46,14 @@
 <h3 align="center">AI tools I work with confidently</h3>
 <p align="center">
   <a href="https://grok.com">
-    <img src="https://cdn.simpleicons.org/x/FFFFFF" alt="Grok" height="40" />
+    <img src="./grok%20logo%20.png" alt="Grok" height="40" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/anthropic/D97757" alt="Claude Code" height="40" />
+  <img src="./claude%20code%20logo.png" alt="Claude Code" height="40" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/openai/FFFFFF" alt="ChatGPT" height="40" />
+  <img src="./chat%20gpt%20logo.png" alt="ChatGPT" height="40" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" height="40" />
+  <img src="./gemini%20logo.png" alt="Gemini" height="40" />
 </p>
 ---
 
