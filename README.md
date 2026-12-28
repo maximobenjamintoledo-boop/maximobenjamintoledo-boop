@@ -55,7 +55,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="./gemini%20logo.png" alt="Gemini" height="40" />
 </p>
-```[cite: 11]
+
 ---
 
 <p align="center">
