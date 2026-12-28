@@ -46,15 +46,16 @@
 <h3 align="center">AI tools I work with confidently</h3>
 <p align="center">
   <a href="https://grok.com">
-    <img src="./grok%20logo%20.png" alt="Grok" height="40" />
+    <img src="./logo%20grok%20de%20blanco.jpg" alt="Grok" height="40" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="./claude%20code%20logo.png" alt="Claude Code" height="40" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./chat%20gpt%20logo.png" alt="ChatGPT" height="40" />
+  <img src="./chat%20gpt%20logo%20de%20blanco.jpg" alt="ChatGPT" height="40" />
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="./gemini%20logo.png" alt="Gemini" height="40" />
 </p>
+```[cite: 11]
 ---
 
 <p align="center">
